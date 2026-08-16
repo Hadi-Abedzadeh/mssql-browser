@@ -106,29 +106,3 @@ php artisan vendor:publish --tag=database-browser-config
 ```bash
 php artisan vendor:publish --tag=database-browser-views
 ```
-
-## GitHub publishing
-
-Create a repository named `mssql-browser` under the GitHub account `hadi-abedzadeh`, then run from this package directory:
-
-```bash
-git init
-git add .
-git commit -m "Initial release"
-git branch -M main
-git remote add origin https://github.com/hadi-abedzadeh/mssql-browser.git
-git push -u origin main
-```
-
-For Packagist releases, create version tags such as:
-
-```bash
-git tag v1.0.0
-git push origin v1.0.0
-```
-
-The Composer package name is `hadiabedzadeh/mssql-browser`; the GitHub account name does not need to match the Packagist vendor character-for-character.
-
-## Security
-
-This package exposes database browsing, row editing/deletion, SQL querying, and export capabilities. Do not expose it publicly without strong access controls. The included query editor is intentionally restricted to read-only `SELECT`/`WITH` statements.
