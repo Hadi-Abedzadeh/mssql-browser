@@ -1,0 +1,47 @@
+{
+    "name": "hadiabedzadeh/mssql-browser",
+    "description": "A Laravel package for browsing Microsoft SQL Server databases with pagination, row editing/deleting, a read-only query editor, and SQL export.",
+    "type": "library",
+    "license": "proprietary",
+    "keywords": [
+        "laravel",
+        "mssql",
+        "sql-server",
+        "database-browser",
+        "database"
+    ],
+    "homepage": "https://github.com/hadi-abedzadeh/mssql-browser",
+    "support": {
+        "issues": "https://github.com/hadi-abedzadeh/mssql-browser/issues",
+        "source": "https://github.com/hadi-abedzadeh/mssql-browser"
+    },
+    "authors": [
+        {
+            "name": "Hadi Abedzadeh"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "illuminate/database": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/view": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HadiAbedzadeh\\MssqlBrowser\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HadiAbedzadeh\\MssqlBrowser\\MssqlBrowserServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
