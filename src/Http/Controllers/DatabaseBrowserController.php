@@ -606,17 +606,17 @@ class DatabaseBrowserController extends Controller
         }
 
         if (in_array($dataType, [
-                'tinyint',
-                'smallint',
-                'int',
-                'bigint',
-                'decimal',
-                'numeric',
-                'money',
-                'smallmoney',
-                'float',
-                'real',
-            ], true) && is_numeric($value)) {
+            'tinyint',
+            'smallint',
+            'int',
+            'bigint',
+            'decimal',
+            'numeric',
+            'money',
+            'smallmoney',
+            'float',
+            'real',
+        ], true) && is_numeric($value)) {
             return (string) $value;
         }
 
